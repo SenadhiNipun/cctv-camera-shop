@@ -25,6 +25,7 @@ Categories: kits, cameras, wifi, doorbells, recorders, storage, accessories.
 
 Photos: put files in `site/images/` and write `images/name.jpg` in the image column, or use an `https://` link.
 Use only photos you are allowed to use.
+The photos in `site/images/demo/` are for the demo only and belong to their owners. Replace them before the real shop opens.
 
 ## 3. Go online
 1. Set `sampleMode: false` in `site/config.js` when the real products are in.

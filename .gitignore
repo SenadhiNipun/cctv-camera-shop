@@ -1,5 +1,3 @@
 .DS_Store
 node_modules/
 .env
-# Borrowed photos for the private client demo. Do not publish.
-site/images/demo/
