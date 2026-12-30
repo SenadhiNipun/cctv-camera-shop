@@ -1,0 +1,15 @@
+id,name,category,brand,price,stock,megapixels,cameras,warranty,featured,image,description,specs
+KIT-2,2 Camera Home Kit,kits,Sample A,38500,6,2,2,2 years,yes,,Covers a front gate and a back door. Everything needed for a small house.,Cameras: 2 bullet | Recorder: 4 channel DVR | Hard disk: 500 GB | Cable: 40 m
+KIT-4,4 Camera Home Kit,kits,Sample A,59500,8,2,4,2 years,yes,,Covers all four sides of a house or a small shop.,"Cameras: 2 bullet, 2 dome | Recorder: 4 channel DVR | Hard disk: 1 TB | Cable: 80 m"
+KIT-8,8 Camera Business Kit,kits,Sample B,118000,3,5,8,2 years,yes,,"For shops, offices and stores with several rooms.","Cameras: 4 bullet, 4 dome | Recorder: 8 channel DVR | Hard disk: 2 TB | Cable: 160 m"
+KIT-16,16 Camera Site Kit,kits,Sample B,245000,0,5,16,2 years,no,,"For warehouses, factories and larger buildings.","Cameras: 10 bullet, 6 dome | Recorder: 16 channel DVR | Hard disk: 4 TB | Cable: 305 m"
+CAM-B2,2MP Outdoor Bullet Camera,cameras,Sample A,6900,24,2,,2 years,yes,,"Weatherproof camera for gates, walls and driveways.",Resolution: 1080p | Night vision: 20 m | Lens: 3.6 mm | Use: Outdoor
+CAM-D2,2MP Indoor Dome Camera,cameras,Sample A,5900,18,2,,2 years,no,,Compact ceiling camera for rooms and counters.,Resolution: 1080p | Night vision: 20 m | Lens: 2.8 mm | Use: Indoor
+CAM-B5,5MP Colour Night Bullet Camera,cameras,Sample B,12500,10,5,,2 years,yes,,Keeps a colour picture at night using a built-in light.,Resolution: 5MP | Night vision: 30 m colour | Lens: 2.8 mm | Audio: Built-in mic
+CAM-W4,4MP Wi-Fi Pan and Tilt Camera,cameras,Sample C,13900,12,4,,1 year,yes,,Turn the camera and talk through it from your phone. No recorder needed.,Resolution: 4MP | Connection: Wi-Fi | Storage: Memory card | Audio: Two-way
+DVR-4,4 Channel DVR,recorders,Sample A,14500,9,5,,2 years,no,,"Records up to four analogue HD cameras, with viewing on your phone.","Channels: 4 | Supports: Up to 5MP | Hard disk: 1 bay, not included | Output: HDMI, VGA"
+NVR-8,8 Channel PoE NVR,recorders,Sample B,42000,4,8,,2 years,no,,Powers and records eight IP cameras using one network cable each.,Channels: 8 | Supports: Up to 8MP | PoE ports: 8 | Hard disk: Not included
+HDD-1,1 TB Surveillance Hard Disk,storage,Sample D,16500,15,,,2 years,no,,"Hard disk made for recording all day, every day.",Capacity: 1 TB | Size: 3.5 inch | Interface: SATA
+HDD-2,2 TB Surveillance Hard Disk,storage,Sample D,24500,7,,,2 years,no,,Twice the recording time for 8 camera systems.,Capacity: 2 TB | Size: 3.5 inch | Interface: SATA
+CBL-100,"Coaxial Cable with Power, 100 m",accessories,Sample E,9800,20,,,,no,,Video and power in a single cable run.,Length: 100 m | Type: RG59 with power
+PSU-12,12V 10A Power Supply,accessories,Sample E,4200,2,,,6 months,no,,One power box for up to eight cameras.,"Output: 12V DC, 10A | Case: Metal"
