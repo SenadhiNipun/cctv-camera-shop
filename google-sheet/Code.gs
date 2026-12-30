@@ -1,5 +1,5 @@
 // Paste into Google Sheets > Extensions > Apps Script. Run "setup" once, then deploy as a web app.
-const PRODUCT_COLS = ["id","name","category","brand","price","stock","megapixels","cameras","warranty","featured","image","description","specs"];
+const PRODUCT_COLS = ["id","name","category","brand","price","stock","megapixels","cameras","warranty","featured","image","description","specs","scene"];
 const ORDER_COLS = ["date","number","type","status","name","phone","address","payment","items","total","note"];
 
 function setup() {

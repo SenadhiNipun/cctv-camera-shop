@@ -1,15 +1,53 @@
-id,name,category,brand,price,stock,megapixels,cameras,warranty,featured,image,description,specs
-KIT-2,2 Camera Home Kit,kits,Sample A,38500,6,2,2,2 years,yes,,Covers a front gate and a back door. Everything needed for a small house.,Cameras: 2 bullet | Recorder: 4 channel DVR | Hard disk: 500 GB | Cable: 40 m
-KIT-4,4 Camera Home Kit,kits,Sample A,59500,8,2,4,2 years,yes,,Covers all four sides of a house or a small shop.,"Cameras: 2 bullet, 2 dome | Recorder: 4 channel DVR | Hard disk: 1 TB | Cable: 80 m"
-KIT-8,8 Camera Business Kit,kits,Sample B,118000,3,5,8,2 years,yes,,"For shops, offices and stores with several rooms.","Cameras: 4 bullet, 4 dome | Recorder: 8 channel DVR | Hard disk: 2 TB | Cable: 160 m"
-KIT-16,16 Camera Site Kit,kits,Sample B,245000,0,5,16,2 years,no,,"For warehouses, factories and larger buildings.","Cameras: 10 bullet, 6 dome | Recorder: 16 channel DVR | Hard disk: 4 TB | Cable: 305 m"
-CAM-B2,2MP Outdoor Bullet Camera,cameras,Sample A,6900,24,2,,2 years,yes,,"Weatherproof camera for gates, walls and driveways.",Resolution: 1080p | Night vision: 20 m | Lens: 3.6 mm | Use: Outdoor
-CAM-D2,2MP Indoor Dome Camera,cameras,Sample A,5900,18,2,,2 years,no,,Compact ceiling camera for rooms and counters.,Resolution: 1080p | Night vision: 20 m | Lens: 2.8 mm | Use: Indoor
-CAM-B5,5MP Colour Night Bullet Camera,cameras,Sample B,12500,10,5,,2 years,yes,,Keeps a colour picture at night using a built-in light.,Resolution: 5MP | Night vision: 30 m colour | Lens: 2.8 mm | Audio: Built-in mic
-CAM-W4,4MP Wi-Fi Pan and Tilt Camera,cameras,Sample C,13900,12,4,,1 year,yes,,Turn the camera and talk through it from your phone. No recorder needed.,Resolution: 4MP | Connection: Wi-Fi | Storage: Memory card | Audio: Two-way
-DVR-4,4 Channel DVR,recorders,Sample A,14500,9,5,,2 years,no,,"Records up to four analogue HD cameras, with viewing on your phone.","Channels: 4 | Supports: Up to 5MP | Hard disk: 1 bay, not included | Output: HDMI, VGA"
-NVR-8,8 Channel PoE NVR,recorders,Sample B,42000,4,8,,2 years,no,,Powers and records eight IP cameras using one network cable each.,Channels: 8 | Supports: Up to 8MP | PoE ports: 8 | Hard disk: Not included
-HDD-1,1 TB Surveillance Hard Disk,storage,Sample D,16500,15,,,2 years,no,,"Hard disk made for recording all day, every day.",Capacity: 1 TB | Size: 3.5 inch | Interface: SATA
-HDD-2,2 TB Surveillance Hard Disk,storage,Sample D,24500,7,,,2 years,no,,Twice the recording time for 8 camera systems.,Capacity: 2 TB | Size: 3.5 inch | Interface: SATA
-CBL-100,"Coaxial Cable with Power, 100 m",accessories,Sample E,9800,20,,,,no,,Video and power in a single cable run.,Length: 100 m | Type: RG59 with power
-PSU-12,12V 10A Power Supply,accessories,Sample E,4200,2,,,6 months,no,,One power box for up to eight cameras.,"Output: 12V DC, 10A | Case: Metal"
+id,name,category,brand,price,stock,megapixels,cameras,warranty,featured,image,description,specs,scene
+KIT-2,2 Camera Home Kit,kits,,38500,6,2,2,2 years,yes,,Covers a front gate and a back door. Everything needed for a small house.,Cameras: 2 bullet | Recorder: 4 channel DVR | Hard disk: 500 GB | Cable: 40 m,
+KIT-4,4 Camera Home Kit,kits,,59500,8,2,4,2 years,yes,,Covers all four sides of a house or a small shop.,"Cameras: 2 bullet, 2 dome | Recorder: 4 channel DVR | Hard disk: 1 TB | Cable: 80 m",
+KIT-8,8 Camera Business Kit,kits,,118000,3,5,8,2 years,no,,"For shops, offices and stores with several rooms.","Cameras: 4 bullet, 4 dome | Recorder: 8 channel DVR | Hard disk: 2 TB | Cable: 160 m",
+KIT-16,16 Camera Site Kit,kits,,245000,2,5,16,2 years,no,,"For warehouses, factories and larger buildings.","Cameras: 10 bullet, 6 dome | Recorder: 16 channel DVR | Hard disk: 4 TB | Cable: 305 m",
+KIT-W4,4 Camera Wi-Fi Kit,kits,,84500,5,3,,2 years,no,,Four outdoor cameras that connect to the recorder without video cables.,Cameras: 4 Wi-Fi bullet | Recorder: 8 channel Wi-Fi NVR | Hard disk: 1 TB | Power: Adapter for each camera,
+CAM-8S,8MP Smart Bullet Camera,cameras,,28900,9,8,,2 years,yes,,"4K detail, with alerts for people and vehicles.",Resolution: 8MP | Night vision: 30 m | Connection: PoE network cable | Use: Outdoor,
+CAM-T5,5MP Outdoor Turret Camera,cameras,,18900,11,5,,2 years,yes,,A small turret camera that fits neatly under a roof edge.,Resolution: 5MP | Night vision: 30 m | Connection: PoE network cable | Use: Outdoor,
+CAM-B2,2MP Outdoor Bullet Camera,cameras,,6900,24,2,,2 years,no,,"Weatherproof camera for gates, walls and driveways.",Resolution: 1080p | Night vision: 20 m | Lens: 3.6 mm | Use: Outdoor,
+CAM-D2,2MP Indoor Dome Camera,cameras,,5900,18,2,,2 years,no,,Compact ceiling camera for rooms and counters.,Resolution: 1080p | Night vision: 20 m | Lens: 2.8 mm | Use: Indoor,
+CAM-B5,5MP Colour Night Bullet Camera,cameras,,12500,10,5,,2 years,yes,,Keeps a colour picture at night using a built-in light.,Resolution: 5MP | Night vision: 30 m colour | Lens: 2.8 mm | Audio: Built-in mic,
+CAM-L8,8MP Long Range Bullet Camera,cameras,,34500,4,8,,2 years,no,,"A long lens for driveways, yards and boundary walls.",Resolution: 8MP | Night vision: 80 m | Lens: 6 mm | Use: Outdoor,
+CAM-S4,4MP Slim Bullet Camera,cameras,,16800,13,4,,2 years,no,,A slim body for shop fronts and entrances.,Resolution: 4MP | Night vision: 30 m | Lens: 2.8 mm | Use: Outdoor,
+CAM-V2,2MP Zoom Lens Bullet Camera,cameras,,11900,7,2,,2 years,no,,Adjust the lens by hand to frame the exact area.,Resolution: 1080p | Night vision: 40 m | Lens: 2.8 to 12 mm | Use: Outdoor,
+CAM-K2,2MP Black Bullet Camera,cameras,,9800,14,2,,2 years,no,,Black housing that blends into dark walls and gates.,Resolution: 1080p | Night vision: 40 m | Lens: 3.6 mm | Use: Outdoor,
+CAM-M2,2MP Mini Bullet Camera,cameras,,5400,22,2,,1 year,no,,A very small camera for tight corners.,Resolution: 1080p | Night vision: 15 m | Lens: 3.6 mm | Use: Indoor or outdoor,
+CAM-E5,5MP Dual Light Turret Camera,cameras,,13200,10,5,,2 years,no,,Two night lights for an even picture in the dark.,Resolution: 5MP | Night vision: 40 m | Lens: 2.8 mm | Use: Indoor or outdoor,
+CAM-A5,5MP Turret Camera with Mic,cameras,,14600,8,5,,2 years,no,,Records clear sound along with the picture.,Resolution: 5MP | Night vision: 40 m | Audio: Built-in mic | Use: Indoor or outdoor,
+CAM-KD,2MP Black Dome Camera,cameras,,6400,16,2,,2 years,no,,A dark dome for ceilings in shops and restaurants.,Resolution: 1080p | Night vision: 20 m | Lens: 3.6 mm | Use: Indoor,
+CAM-VD,2MP Vandal Proof Dome Camera,cameras,,12900,6,2,,2 years,no,,A metal body and hard cover for public places.,Resolution: 1080p | Night vision: 20 m | Body: Metal | Use: Indoor or outdoor,
+CAM-MD,4MP Mini Dome Camera,cameras,,15500,9,4,,2 years,no,,"A small, quiet design for offices and reception areas.",Resolution: 4MP | Night vision: 30 m | Lens: 2.8 mm | Use: Indoor,
+CAM-P8,8MP Pro Bullet Camera,cameras,,39800,3,8,,2 years,no,,High detail for car parks and loading areas.,Resolution: 8MP | Night vision: 60 m | Lens: Motorised zoom | Use: Outdoor,
+WIFI-S,4K Solar Wi-Fi Camera,wifi,,58500,5,8,,1 year,yes,,"Runs on sunlight, with no power cable to install.",Resolution: 8MP | Power: Battery and solar panel | Connection: Wi-Fi | Use: Outdoor,
+CAM-W4,4MP Wi-Fi Pan and Tilt Camera,wifi,,13900,12,4,,1 year,no,,Turn the camera and talk through it from your phone. No recorder needed.,Resolution: 4MP | Connection: Wi-Fi | Storage: Memory card | Audio: Two-way,
+WIFI-H,Indoor Wi-Fi Home Camera,wifi,,12500,17,4,,1 year,yes,,Look around the room from anywhere and speak to your family.,Resolution: 4MP | Connection: Wi-Fi | Movement: Pan and tilt | Audio: Two-way,
+WIFI-O,Outdoor Wi-Fi Tracking Camera,wifi,,32500,6,8,,1 year,yes,,Follows people and cars as they move across your garden.,"Resolution: 8MP | Connection: Wi-Fi | Movement: Pan, tilt and tracking | Night vision: Colour",
+WIFI-R,2MP Baby and Pet Camera,wifi,,8900,20,2,,1 year,no,,A friendly camera for bedrooms and living rooms.,Resolution: 1080p | Connection: Wi-Fi | Movement: Pan and tilt | Audio: Two-way,
+WIFI-D,Dual Lens Wi-Fi Camera,wifi,,21500,7,5,,1 year,no,,One lens stays fixed while the other looks around.,Resolution: 5MP and 5MP | Connection: Wi-Fi | Movement: Pan and tilt | Use: Indoor,
+WIFI-P,Outdoor Wi-Fi PTZ Camera,wifi,,24900,8,5,,1 year,no,,Full turning view for yards and shop fronts.,Resolution: 5MP | Connection: Wi-Fi | Movement: Pan and tilt | Use: Outdoor,
+WIFI-B,3MP Outdoor Wi-Fi Bullet Camera,wifi,,14900,10,3,,1 year,no,,Three antennas for a stronger signal outdoors.,Resolution: 3MP | Connection: Wi-Fi | Night vision: 30 m | Use: Outdoor,
+PTZ-8,8MP Zoom PTZ Camera,wifi,,96500,2,8,,2 years,no,,Turn and zoom to read detail far away.,Resolution: 8MP | Zoom: Optical | Connection: PoE network cable | Use: Outdoor,
+PTZ-D,Dual View PTZ Camera,wifi,,72000,3,4,,2 years,no,,A wide view and a close view in one camera.,"Resolution: 4MP and 4MP | Movement: Pan, tilt and zoom | Light: Warning light | Use: Outdoor",
+PTZ-S,Speed Dome PTZ Camera,wifi,,64500,3,2,,2 years,no,,Fast turning camera for car parks and large sites.,Resolution: 1080p | Zoom: Optical | Night vision: 100 m | Use: Outdoor,
+BELL-W,Wi-Fi Video Doorbell,doorbells,,26500,9,5,,1 year,yes,,See and speak to visitors before you open the door.,Resolution: 5MP | Connection: Wi-Fi | Power: Wired | Audio: Two-way,
+BELL-P,PoE Video Doorbell,doorbells,,28500,5,5,,1 year,no,,One network cable for both power and video.,Resolution: 5MP | Connection: PoE network cable | Audio: Two-way | Night vision: Yes,
+BELL-C,Video Doorbell with Chime,doorbells,,22900,8,3,,1 year,no,,Includes an indoor chime you can hear in any room.,Resolution: 3MP | Connection: Wi-Fi | Included: Indoor chime | Audio: Two-way,
+BELL-7,7 Inch Video Door Phone,doorbells,,31500,6,,,1 year,no,,A colour screen inside and a call button at the gate.,Screen: 7 inch colour | Connection: Wired | Audio: Two-way | Gate unlock: Supported,
+NVR-S8,8 Channel Compact NVR,recorders,,46500,6,8,,2 years,yes,,"A quiet recorder for eight cameras, day and night.",Channels: 8 | Supports: Up to 8MP | PoE ports: 8 | Hard disk: 2 TB included,
+DVR-4,4 Channel DVR,recorders,,14500,9,5,,2 years,no,,"Records up to four analogue HD cameras, with viewing on your phone.","Channels: 4 | Supports: Up to 5MP | Hard disk: 1 bay, not included | Output: HDMI, VGA",
+NVR-8,8 Channel PoE NVR,recorders,,42000,4,8,,2 years,no,,Powers and records eight IP cameras using one network cable each.,Channels: 8 | Supports: Up to 8MP | PoE ports: 8 | Hard disk: Not included,
+NVR-W,8 Channel Wi-Fi NVR,recorders,,29500,7,5,,2 years,no,,Connects to Wi-Fi cameras with no network cables.,Channels: 8 | Supports: Up to 5MP | Connection: Wi-Fi | Hard disk: Not included,
+HDD-1,1 TB Surveillance Hard Disk,storage,,16500,15,,,2 years,no,,"Hard disk made for recording all day, every day.",Capacity: 1 TB | Size: 3.5 inch | Interface: SATA,
+HDD-2,2 TB Surveillance Hard Disk,storage,,24500,7,,,2 years,no,,Twice the recording time for 8 camera systems.,Capacity: 2 TB | Size: 3.5 inch | Interface: SATA,
+HDD-4,4 TB Surveillance Hard Disk,storage,,39500,8,,,2 years,no,,For 16 camera systems and longer recording.,Capacity: 4 TB | Size: 3.5 inch | Interface: SATA,
+HDD-6,6 TB Surveillance Hard Disk,storage,,58500,4,,,2 years,no,,More days of recording for high resolution cameras.,Capacity: 6 TB | Size: 3.5 inch | Interface: SATA,
+HDD-8,8 TB Surveillance Hard Disk,storage,,79500,3,,,2 years,no,,"Our largest disk, for sites that record all day in 4K.",Capacity: 8 TB | Size: 3.5 inch | Interface: SATA,
+SD-256,256 GB Camera Memory Card,storage,,9800,25,,,1 year,no,,Storage for Wi-Fi cameras and doorbells.,Capacity: 256 GB | Type: microSD,
+CBL-100,"Coaxial Cable with Power, 100 m",accessories,,9800,20,,,,no,,Video and power in a single cable run.,Length: 100 m | Type: RG59 with power,
+CBL-B,"Black Outdoor Coaxial Cable, 100 m",accessories,,8900,12,,,,no,,Strong outer cover for outdoor runs.,Length: 100 m | Type: RG59,
+CBL-20,"Ready Made Camera Cable, 20 m",accessories,,2400,30,,,,no,,Connectors already fitted. Plug in and use.,Length: 20 m | Connectors: BNC and power,
+PSU-12,12V 10A Power Supply,accessories,,4200,2,,,6 months,no,,One power box for up to eight cameras.,"Output: 12V DC, 10A | Case: Metal",
+PSU-20,12V 20A Power Supply,accessories,,7600,6,,,6 months,no,,For larger systems of up to sixteen cameras.,"Output: 12V DC, 20A | Case: Metal, ventilated",
+PSU-5,12V 5A Power Adapter,accessories,,2900,18,,,6 months,no,,A neat plug-in adapter for small systems.,"Output: 12V DC, 5A | Case: Sealed",

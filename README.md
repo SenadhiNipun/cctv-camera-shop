@@ -21,6 +21,8 @@ Until a WhatsApp number or Google Sheet is added, checkout runs as a demo and se
 Orders appear in the Orders tab. Stock does not go down by itself: lower it when you confirm an order.
 If you change `Code.gs` later, deploy a new version.
 
+Categories: kits, cameras, wifi, doorbells, recorders, storage, accessories.
+
 Photos: put files in `site/images/` and write `images/name.jpg` in the image column, or use an `https://` link.
 Use only photos you are allowed to use.
 
